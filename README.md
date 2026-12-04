@@ -3,7 +3,7 @@
 AEGIS: Almost Surely Safe <br> Offline Reinforcement Learning
 </h1>
 
-<h3 align="center"><a href="">Paper</a></h3>
+<h3 align="center"><a href="https://arxiv.org/abs/2612.04716">Paper</a> | <a href="https://rllab-snu.github.io/projects/AEGIS/">Project Page</a></h3>
 <div align="center">
 </div>
 
